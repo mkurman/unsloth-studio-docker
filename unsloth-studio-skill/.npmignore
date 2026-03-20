@@ -1,0 +1,14 @@
+# Source and development files
+.git/
+.github/
+.gitignore
+.vscode/
+
+# Documentation (README is included by default)
+CHANGELOG.md
+CONTRIBUTING.md
+
+# Development
+node_modules/
+*.log
+.DS_Store
